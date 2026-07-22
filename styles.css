@@ -227,6 +227,20 @@ main {
   background-position: center;
   background-repeat: no-repeat;
 }
+.currency-table--date {
+  width: 190px;
+  height: 30px;
+  margin: 0 auto; /*Centrar en medio*/
+  margin-top: 15px;
+  padding: 8px;
+  background-color: var(--soft-orange);
+  border-radius: 8px;
+}
+.currency-table--date p {
+  font-size: 1.2rem;
+  line-height: 1.5rem;
+  color: var(--warm-black);
+}
 /*--------------------------------------------------------------*/
 .main-commissions-table {
   width: 70%;
@@ -279,4 +293,26 @@ main {
   font-weight: normal;
   line-height: 1.7rem;
   color: #757575;
+}
+.commissions-table--date {
+  width: 190px;
+  height: 30px;
+  margin: 0 auto; /*Centrar en medio*/
+  margin-top: 15px;
+  padding: 8px;
+  background-color: var(--secondary-blue);
+  border-radius: 8px;
+}
+.commissions-table--date p {
+  font-size: 1.2rem;
+  line-height: 1.5rem;
+  color: var(--warm-black);
+}
+
+.main.product-detail {
+  position: relative;
+  width: 100%;
+  min-width: 320px;
+  height: auto;
+  padding: 20px 10px;
 }
